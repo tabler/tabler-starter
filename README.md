@@ -8,6 +8,9 @@ Minimal starter template for <a href="https://github.com/tabler/tabler">Tabler</
 
 ## Try it online
 
+<a href="https://codespaces.new/tabler/tabler-starter"><img src="https://github.com/codespaces/badge.svg" alt="Open in GitHub Codespaces"></a>
+
+- **GitHub Codespaces:** <https://codespaces.new/tabler/tabler-starter> — full VS Code in the browser, `npm install` runs for you and the Vite dev server preview opens automatically
 - **StackBlitz:** <https://stackblitz.com/github/tabler/tabler-starter>
 - **CodeSandbox:** <https://codesandbox.io/s/github/tabler/tabler-starter>
 
