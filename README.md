@@ -9,7 +9,7 @@ Minimal starter template for <a href="https://github.com/tabler/tabler">Tabler</
 ## Try it online
 
 - **StackBlitz:** <https://stackblitz.com/github/tabler/tabler-starter>
-- **CodeSandbox:** <https://codesandbox.io/p/github/tabler/tabler-starter>
+- **CodeSandbox:** <https://codesandbox.io/s/github/tabler/tabler-starter>
 
 ## Use it locally
 
